@@ -1,0 +1,65 @@
+/* [wxMaxima batch file version 1] [ DO NOT EDIT BY HAND! ]*/
+/* [ Created with wxMaxima version 22.04.0 ] */
+/* [wxMaxima: input   start ] */
+file_search_maxima: append (file_search_maxima,["C:/Users/Usuario/Downloads/maxima"])$
+/* [wxMaxima: input   end   ] */
+
+
+/* [wxMaxima: input   start ] */
+load("biseccion.mac");
+load("newton.mac");
+load("puntofijo.mac");
+load("secante.mac");
+load("posicionfalsa.mac");
+load("steffensen.mac");
+load("polagrange.mac");
+/* [wxMaxima: input   end   ] */
+
+
+
+/* [wxMaxima: input   start ] */
+/* Example for Bisection Method */
+f(x) := x^3 + 4*x^2 - 10;
+biseccion(1, 1.5, 2, 20);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+/* Example for Newton-Raphson Method */
+f(x) := x - sin(x) - 0.5;
+newton(1.2, 4, 8);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+/* Example for Fixed Point Method */
+g(x) := cos(x) + 0.5;
+puntofijo(1.0, 4, 20);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+/* Example for Secant Method */
+f(x) := x^3 + 4*x^2 - 10;
+secante(1, 1.5, 4, 20);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+/* Example for False Position Method */
+f(x) := x^3 + 4*x^2 - 10;
+posicionfalsa(1, 1.5, 4, 20);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+/* Example for Steffensen's Method */
+f(x) := x^3 + 4*x^2 - 10;
+steffensen(1.2, 4, 20);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+/* Example for Lagrange Interpolation */
+data : matrix([-1, 0, 1], [1, 0, 1]);
+polagrange(data);
+/* [wxMaxima: input   end   ] */
+
+
+
+/* Old versions of Maxima abort on loading files that end in a comment. */
+"Created with wxMaxima 22.04.0"$
